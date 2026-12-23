@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小蜜蜂补单平台_商家销量提升方案_电商补单服务解析</title>
+<meta name="description" content="小蜜蜂补单平台提供电商商家销量提升与真实买家补单服务，含平台规则解读、成本方案与合规建议，助力店铺流量与转化提升。">
+<meta name="keywords" content="小蜜蜂补单平台,补单平台,电商补单,销量提升,真实买家补单,店铺流量,转化提升">
+<meta property="og:title" content="小蜜蜂补单平台_商家销量提升方案_电商补单服务解析">
+<meta property="og:description" content="小蜜蜂补单平台聚焦电商商家销量提升与补单服务，解读平台规则、成本结构与合规要点。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xiaomifengbudan.example/">
+<style>
+:root{
+  --brand:#f0b429;
+  --brand-dark:#b57e0a;
+  --brand-soft:#fdf3d7;
+  --ink:#1d2430;
+  --ink-soft:#4a5568;
+  --line:#e3e7ee;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --accent:#2f6fed;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(29,36,48,.08);
+  --shadow-hover:0 14px 36px rgba(29,36,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font-family:inherit;cursor:pointer}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#1d2430;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:70px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ffd75e,#f0b429);color:#1d2430;font-weight:900;font-size:1.05rem;
+  box-shadow:0 4px 14px rgba(240,180,41,.45);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:.06em}
+.main-nav ul{display:flex;gap:.25rem;align-items:center}
+.main-nav a{padding:.55rem .8rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-soft);transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#1d2430}
+.nav-toggle{display:none;background:transparent;border:2px solid var(--line);border-radius:10px;padding:.4rem .6rem}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#fffdf5 0%,#fdf3d7 45%,#eef3ff 100%);
+  padding:4.5rem 0 4rem;border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,180,41,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.35rem .9rem;border-radius:999px;border:1px solid rgba(240,180,41,.45);
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.85rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-dark);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:rgba(240,180,41,.38);z-index:-1;border-radius:3px}
+.hero p{color:var(--ink-soft);font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.78rem 1.5rem;
+  font-weight:700;font-size:.96rem;border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#1d2430;box-shadow:0 8px 22px rgba(240,180,41,.42)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(240,180,41,.55)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed rgba(29,36,48,.18)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-hover);border:1px solid rgba(255,255,255,.9)}
+.hero-float{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.84rem;font-weight:700;border:1px solid var(--line);
+}
+.hero-float i{width:10px;height:10px;border-radius:50%;background:#25c26e;box-shadow:0 0 0 4px rgba(37,194,110,.18)}
+
+/* section base */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand-dark);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:.4rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;height:100%;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(240,180,41,.7)}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin:0 0 .5rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* search + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:340px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border:2px solid var(--line);border-radius:12px;font-size:.95rem;
+  background:#fff;transition:border-color .2s,box-shadow .2s;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(240,180,41,.18);outline:none}
+.search-box svg{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--ink-soft);stroke-width:2}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;
+  color:var(--ink-soft);transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#1d2430}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.95rem}
+
+/* article cards */
+.article{display:flex;flex-direction:column;gap:.75rem}
+.article figure{margin:0;border-radius:12px;overflow:hidden}
+.article img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s}
+.article:hover img{transform:scale(1.05)}
+.article .meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.8rem;color:var(--ink-soft);align-items:center}
+.article .chip{background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.1rem .65rem;font-weight:700}
+.article h3{font-size:1.05rem;margin:0}
+.article p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn.liked{background:#ffe9e9;border-color:#ffb3b3;color:#d23030}
+.mini-btn.saved{background:#e8f0ff;border-color:#a9c4ff;color:#1f57c9}
+.mini-btn.copied{background:#e6f8ee;border-color:#9fe0bb;color:#17703f}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.2rem 1.3rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:counter(step);position:absolute;top:-16px;left:1.2rem;
+  width:34px;height:34px;border-radius:50%;background:var(--brand);color:#1d2430;font-weight:800;
+  display:grid;place-items:center;font-size:.95rem;box-shadow:0 4px 12px rgba(240,180,41,.5);
+}
+.step h3{font-size:1rem;margin:.4rem 0 .45rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;align-items:stretch}
+.price-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.price-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.price-card.featured{border:2px solid var(--brand);position:relative;box-shadow:0 10px 30px rgba(240,180,41,.24)}
+.price-card.featured::before{
+  content:"推荐方案";position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+  background:var(--brand);color:#1d2430;font-size:.76rem;font-weight:800;padding:.2rem .9rem;border-radius:999px;
+}
+.price-card h3{margin:0 0 .2rem;font-size:1.1rem}
+.price-card .price{font-size:2rem;font-weight:800;color:var(--brand-dark);line-height:1.3}
+.price-card .price small{font-size:.85rem;font-weight:500;color:var(--ink-soft)}
+.price-card ul{margin:1rem 0 1.4rem;display:grid;gap:.55rem}
+.price-card li{font-size:.92rem;color:var(--ink-soft);display:flex;gap:.5rem;align-items:flex-start}
+.price-card li::before{content:"✓";color:#1b9d5c;font-weight:800;flex:0 0 auto}
+.price-card .btn{margin-top:auto;justify-content:center}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#1d2430}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:.8rem}
+.comment .who{display:flex;align-items:center;gap:.6rem;font-size:.9rem;font-weight:700;margin-bottom:.45rem}
+.comment .avatar{width:34px;height:34px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-dark);font-weight:800;font-size:.85rem}
+.comment .time{font-size:.76rem;color:var(--ink-soft);font-weight:500;margin-left:auto}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#1d2430,#2b3648);color:#eef2f8;border-radius:22px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-60px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,180,41,.32),transparent 68%)}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .5rem;position:relative;z-index:1}
+.cta-band p{margin:0;color:#b8c2d3;font-size:.96rem;position:relative;z-index:1}
+.cta-band .btn{z-index:1}
+
+/* footer */
+.site-footer{background:#161c26;color:#aeb9c9;padding:3rem 0 1.5rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a:hover{color:var(--brand)}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8492a8}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:#1d2430;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:200;transition:transform .32s ease;
+  box-shadow:var(--shadow-hover);pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#1d2430;font-size:1.1rem;font-weight:800;box-shadow:0 8px 22px rgba(240,180,41,.5);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s;z-index:150;
+}
+#backTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#backTop:hover{background:var(--brand-dark);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .price-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.75rem 1.25rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem .8rem}
+  section{padding:2.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .cta-band{padding:1.9rem 1.3rem;border-radius:18px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小蜜蜂补单平台 首页">
+      <span class="logo-mark" aria-hidden="true">蜂</span>
+      <span>小蜜蜂补单平台<small>XIAOMIFENG BUDAN</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">服务能力</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insight">资讯解读</a></li>
+        <li><a href="#plan">成本方案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">◆ 电商销量提升 · 真实买家资源</span>
+        <h1 id="hero-title">小蜜蜂补单平台：让店铺<em>销量与转化</em>稳步上行</h1>
+        <p>小蜜蜂补单平台专注为中小电商商家提供补单、销量提升与流量转化的完整解决方案。平台聚合真实买家资源，围绕搜索关键词、店铺权重与详情页转化三个环节，帮助商家建立可持续增长的经营节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">了解服务能力</a>
+          <a class="btn btn-ghost" href="#insight">查看行业解读</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6,800+</strong><span>累计服务商家</span></div>
+          <div><strong>42 类</strong><span>覆盖电商品类</span></div>
+          <div><strong>98.6%</strong><span>补单任务准时率</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="小蜜蜂补单平台运营团队在电脑前分析电商店铺销量与转化数据" loading="eager" width="900" height="600">
+        <span class="hero-float"><i></i>今日任务实时执行中</span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="service-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Service</span>
+        <h2 id="service-title">小蜜蜂补单平台提供的核心服务</h2>
+        <p>补单不是简单的数字游戏。小蜜蜂补单平台把每一次补单任务拆解为搜索、浏览、下单、评价四段行为，用真实买家的正常购物路径替代机械化操作，让店铺数据更贴近自然增长曲线。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <h3>关键词补单</h3>
+          <p>围绕商家指定的核心词、长尾词安排买家搜索路径，包含货比浏览、停留时长与加购动作，帮助商品在搜索结果中获得更真实的权重累积。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">📈</span>
+          <h3>销量提升方案</h3>
+          <p>按店铺所处阶段设计补单节奏，新品期侧重基础销量与评价沉淀，成长期侧重转化率与客单价搭配，成熟期侧重活动备货与口碑维护。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🧭</span>
+          <h3>流量与转化诊断</h3>
+          <p>平台顾问结合店铺流量来源、点击率与详情页完成情况，给出补单之外的结构性建议，避免只补销量不补转化的常见误区。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🛡️</span>
+          <h3>风控与合规提示</h3>
+          <p>补单任务前进行账号与 IP 环境筛查，任务中控制单店日波动区间，任务后提供数据复盘表，帮助商家理解平台规则边界。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">💬</span>
+          <h3>评价与问答维护</h3>
+          <p>基于真实购买行为产生自然评价素材，协助商家梳理买家常见疑问，完善商品问答区内容，提升新客信任度与下单意愿。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🤝</span>
+          <h3>专属顾问对接</h3>
+          <p>每位商家配备一名对接顾问，负责需求登记、任务排期、进度同步与异常处理，让中小商家在补单过程中始终有明确负责人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="alt" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Process</span>
+        <h2 id="process-title">与小蜜蜂补单平台合作的四步流程</h2>
+        <p>从需求沟通到数据复盘，整个补单流程控制在透明、可追踪的框架内。商家可以清楚知道每一笔预算对应的任务数量与执行时间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求登记</h3>
+          <p>商家提交店铺类目、目标商品与期望销量节奏，顾问据此判断季节性与竞争环境，形成初步补单需求单。</p>
+        </div>
+        <div class="step">
+          <h3>方案定制</h3>
+          <p>依据商品单价、目标关键词与评价基础，规划单量、周期与评价比例，并给出预算区间与风险提示。</p>
+        </div>
+        <div class="step">
+          <h3>任务执行</h3>
+          <p>平台按排期分批次派发任务，买家完成搜索、浏览、下单等动作，执行数据可在后台按日查看。</p>
+        </div>
+        <div class="step">
+          <h3>复盘优化</h3>
+          <p>任务结束后输出数据复盘表，对比补单前后流量与转化变化，调整下一阶段的补单力度与关键词布局。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insight-title">补单平台资讯与运营解读</h2>
+        <p>平台规则持续调整，补单的方式与边界也在变化。以下内容整理自小蜜蜂补单平台服务团队的日常观察，供商家在制定销量提升计划时参考。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索资讯</label>
+          <input id="searchInput" type="search" placeholder="搜索关键词，如：权重、转化、评价" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="资讯标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="权重">权重</button>
+          <button class="tag-btn" data-tag="转化">转化</button>
+          <button class="tag-btn" data-tag="评价">评价</button>
+          <button class="tag-btn" data-tag="风控">风控</button>
+        </div>
+      </div>
+
+      <div class="grid-2" id="articleList">
+        <article class="card article" data-tag="权重" data-title="搜索权重补单 关键词布局 小蜜蜂补单平台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="商家在后台查看搜索关键词权重与销量曲线的数据页面" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="meta"><span class="chip">权重</span><span>2026-12-03</span><span>运营研究组</span></div>
+          <h3>搜索权重视角：关键词补单为什么需要“慢”</h3>
+          <p>商品搜索权重由点击、转化、停留与售后等多维行为共同构成。小蜜蜂补单平台建议新品期单量按天递进，避免在短时间内出现陡峭曲线。慢节奏的补单更容易被系统判定为自然增长，也为后续真实流量进入留出缓冲空间。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="37">👍 赞 <span class="num">37</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#insight">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article" data-tag="转化" data-title="详情页转化率 电商补单 小蜜蜂补单平台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="电商运营人员在屏幕上对比详情页转化率与浏览量数据" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="meta"><span class="chip">转化</span><span>2026-11-28</span><span>增长顾问组</span></div>
+          <h3>只补销量不补转化，为什么流量却越来越贵</h3>
+          <p>不少商家把补单等同于堆销量，结果销量上去了，转化率却明显下滑，付费推广的成本随之攀升。补单平台的价值在于同时改善点击与转化两个指标，让销量增长与详情页承接能力保持同步，这才是可持续的销量提升。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="52">👍 赞 <span class="num">52</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#insight">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article" data-tag="评价" data-title="真实评价维护 买家秀 小蜜蜂补单平台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="买家在手机上书写商品评价与晒图反馈的场景" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="meta"><span class="chip">评价</span><span>2026-11-22</span><span>服务质控组</span></div>
+          <h3>评价不是越多越好：补单评价的节奏与内容设计</h3>
+          <p>一个成熟商品页的评价应呈现层次：有提到面料手感，也有提到发货速度和包装细节。小蜜蜂补单平台在安排评价时要求内容自然分化，避免清一色的好评模板，让评价区更接近真实购买后的反馈分布。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="28">👍 赞 <span class="num">28</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#insight">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article" data-tag="风控" data-title="补单风控 账号环境 小蜜蜂补单平台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="显示电商平台风控规则与异常订单预警的安全管理屏幕" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="meta"><span class="chip">风控</span><span>2026-11-15</span><span>合规研究组</span></div>
+          <h3>补单风控要点：账号、环境与单量三条底线</h3>
+          <p>补单平台能否长期稳定，取决于对风险的前置判断。账号层面关注买家历史行为一致，环境层面关注设备与网络特征分散，单量层面关注日波动幅度。三条底线同时满足，商家才能把精力放在商品与服务本身。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="64">👍 赞 <span class="num">64</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-url="#insight">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的资讯，换个关键词试试，例如“权重”或“转化”。</p>
+
+      <h3 style="margin-top:2.4rem;font-size:1.15rem">商家留言精选</h3>
+      <div class="comments" id="commentList">
+        <div class="comment">
+          <div class="who"><span class="avatar">林</span>林先生 · 家居日用店主<span class="time">2026-11-30</span></div>
+          <p>按小蜜蜂补单平台顾问给的排期做了三周，店铺搜索进店比之前稳定，详情页停留时长也上来了，比之前那家只知道堆单量的靠谱。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">王</span>王女士 · 女装工作室运营<span class="time">2026-11-26</span></div>
+          <p>最满意的是有数据复盘表，每一单花在哪个关键词上都能看清楚，预算控制得住。新手期不用自己瞎琢磨节奏。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">陈</span>陈先生 · 数码配件店长<span class="time">2026-11-18</span></div>
+          <p>风控筛查做得细，任务执行前后都有记录。评论里的内容也比较自然，没有那种一眼假的模板感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" class="alt" aria-labelledby="plan-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Plan</span>
+        <h2 id="plan-title">不同阶段的补单成本方案</h2>
+        <p>补单预算应与店铺阶段匹配。小蜜蜂补单平台把常见需求归纳为三种方案，商家可根据新品期、成长期与稳定期的差异自由选择，具体价格以顾问核算为准。</p>
+      </div>
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>新品起步方案</h3>
+          <p style="color:var(--ink-soft);font-size:.9rem;margin:.2rem 0 0">适合上新初期、需要基础销量与首批评价的商品</p>
+          <div class="price" style="margin-top:1rem">¥ 起步档 <small>/ 按单核算</small></div>
+          <ul>
+            <li>核心词搜索补单</li>
+            <li>基础评价与晒图</li>
+            <li>每周一次进度同步</li>
+            <li>任务后简要数据反馈</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">咨询起步方案</a>
+        </div>
+        <div class="price-card featured">
+          <h3>成长期增长方案</h3>
+          <p style="color:var(--ink-soft);font-size:.9rem;margin:.2rem 0 0">适合已有稳定流量、需要提速转化的店铺</p>
+          <div class="price" style="margin-top:1rem">¥ 成长档 <small>/ 按季度核算</small></div>
+          <ul>
+            <li>多关键词组合排期</li>
+            <li>转化率与客单价搭配</li>
+            <li>双周数据复盘表</li>
+            <li>专属顾问 1 对 1 对接</li>
+            <li>活动节点加量预案</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">咨询成长方案</a>
+        </div>
+        <div class="price-card">
+          <h3>稳定期维护方案</h3>
+          <p style="color:var(--ink-soft);font-size:.9rem;margin:.2rem 0 0">适合大促前后、需要口碑与数据稳定的成熟店铺</p>
+          <div class="price" style="margin-top:1rem">¥ 维护档 <small>/ 按年核算</small></div>
+          <ul>
+            <li>常驻关键词权重维护</li>
+            <li>评价与问答持续更新</li>
+            <li>风控环境定期筛查</li>
+            <li>季度经营健康诊断</li>
+            <li>大促前压力测试建议</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">咨询维护方案</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于小蜜蜂补单平台的常见问题</h2>
+        <p>以下问题来自商家咨询中的高频反馈，我们尽可能给出清晰、可执行的回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">补单平台与刷单的区别在哪里？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小蜜蜂补单平台强调真实买家路径的完整性，任务包含搜索、浏览、对比与下单等环节，而不是单纯制造订单数字。平台同时提示商家关注平台规则边界，把补单作为销量提升的辅助手段，而不是替代商品与服务本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">补单预算应该如何分配？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般建议把预算按关键词分为核心词、辅助词与长尾词三层，核心词承担权重任务，长尾词承担转化任务。新品期可适度提高长尾词比例，成熟期再向核心词倾斜，具体比例由顾问结合类目竞争度核算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任务执行后多久能看到数据变化？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>销量与评价数据通常在任务完成后较快体现，搜索权重与自然流量的变化需要一定周期观察。小蜜蜂补单平台建议商家至少观察两到四周的进店与转化趋势，再决定是否调整补单力度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">商家需要提供哪些信息？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要提供店铺类目、目标商品链接、期望销量节奏以及当前流量与转化的大致情况。平台不会要求商家提供账号密码等敏感信息，所有沟通与任务确认均通过对接顾问完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保证评价内容自然？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台在派发评价任务时要求买家结合真实收货体验撰写，禁止复制粘贴模板。评价内容会在品类、语气与详略程度上形成差异，并控制图片比例，避免评价区呈现统一格式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">把你的店铺情况告诉小蜜蜂补单平台</h2>
+          <p>留下类目与目标，顾问会在一个工作日内给出补单节奏建议与预算参考。我们更愿意先聊清楚需求，再谈方案。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="reportBtn">提交咨询意向</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小蜜蜂补单平台</h3>
+        <p style="margin:0;color:#96a4b8">聚焦电商商家销量提升与补单服务，提供关键词补单、数据复盘与风控提示，帮助店铺建立稳定增长节奏。</p>
+      </div>
+      <div>
+        <h3>服务栏目</h3>
+        <ul>
+          <li><a href="#service">关键词补单</a></li>
+          <li><a href="#service">销量提升方案</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#plan">成本方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容与支持</h3>
+        <ul>
+          <li><a href="#insight">补单资讯解读</a></li>
+          <li><a href="#insight">商家留言</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">咨询对接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>顾问对接：工作日 9:30 - 18:30</li>
+          <li>邮箱：service@xiaomifengbudan.example</li>
+          <li>地址：华东电商服务集聚区 · 运营中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小蜜蜂补单平台 版权所有</span>
+      <span>关键词：电商补单 · 销量提升 · 真实买家补单</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var tag = a.getAttribute('data-tag');
+      var text = (a.getAttribute('data-title') + ' ' + a.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      a.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.setAttribute('data-count', n);
+        numEl.textContent = n;
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.setAttribute('data-count', n);
+        numEl.textContent = n;
+        showToast('感谢点赞，已记录你的认可');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，稍后可回看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.getAttribute('data-url') || '');
+      var done = function(){
+        btn.classList.add('copied');
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '🔗 复制链接';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        done();
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var link = location.href;
+    if(navigator.share){
+      navigator.share({title:'小蜜蜂补单平台', text:'电商销量提升与补单服务解读', url:link}).catch(function(){});
+    } else {
+      showToast('可复制链接分享给团队成员：' + link.slice(0, 36) + '…');
+    }
+  });
+
+  /* 咨询意向 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('咨询意向已记录，顾问会尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小蜜蜂补单平台",
+  "url": "https://www.xiaomifengbudan.example/",
+  "description": "小蜜蜂补单平台提供电商商家销量提升与真实买家补单服务，包含关键词补单、数据复盘与风控合规提示。",
+  "slogan": "让店铺销量与转化稳步上行",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://www.xiaomifengbudan.example/service",
+    "https://www.xiaomifengbudan.example/insight"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小蜜蜂补单平台",
+  "url": "https://www.xiaomifengbudan.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiaomifengbudan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
