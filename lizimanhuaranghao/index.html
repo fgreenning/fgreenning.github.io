@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栗子漫画_原创国漫平台_条漫与连载推荐</title>
+<meta name="description" content="栗子漫画是专注原创条漫与连载作品的阅读平台，提供新番连载、编辑推荐、作者投稿指南与读者社区互动，每日更新优质国漫。">
+<meta name="keywords" content="栗子漫画,原创漫画,条漫,国漫连载,漫画阅读,漫画投稿">
+<meta name="author" content="栗子漫画">
+<link rel="canonical" href="https://www.lizimanga.example/">
+<meta property="og:title" content="栗子漫画_原创国漫平台_条漫与连载推荐">
+<meta property="og:description" content="栗子漫画是专注原创条漫与连载作品的阅读平台，提供新番连载、编辑推荐、作者投稿指南与读者社区互动。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "栗子漫画",
+  "alternateName": "栗子漫画原创国漫平台",
+  "url": "https://www.lizimanga.example/",
+  "description": "栗子漫画是专注原创条漫与连载作品的阅读平台，提供新番连载、编辑推荐、作者投稿指南与读者社区互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "栗子漫画",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.lizimanga.example/logo.png"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lizimanga.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c2412d;
+  --brand-dark:#9a2f1f;
+  --brand-soft:#fdeee7;
+  --accent:#2f6f6b;
+  --accent-soft:#e3f1ef;
+  --ink:#22201f;
+  --ink-2:#4a4744;
+  --ink-3:#77726d;
+  --line:#e6dfd8;
+  --bg:#faf7f4;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(34,32,31,.08);
+  --shadow-lg:0 14px 40px rgba(34,32,31,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶栏 */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(250,247,244,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.02em;
+  flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#e2743f);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(194,65,45,.35);
+}
+nav.main{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.42rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .18s,color .18s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-dark)}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  border-radius:999px;padding:.62rem 1.35rem;transition:transform .15s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(194,65,45,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--brand-dark);border:1.5px solid var(--brand);}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn-sm{padding:.4rem .9rem;font-size:.86rem}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 78% -10%,rgba(47,111,107,.16),transparent 62%),
+    radial-gradient(820px 380px at 8% 110%,rgba(194,65,45,.14),transparent 60%),
+    var(--bg);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--card);
+  border:1px solid var(--line);color:var(--brand-dark);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.12rem);color:var(--ink-2);max-width:42em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  max-width:520px;
+}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.1rem .9rem;
+  background:linear-gradient(to top,rgba(20,18,17,.82),transparent);
+  color:#fff;font-size:.88rem;
+}
+.hero-badge{
+  position:absolute;top:.9rem;left:.9rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.78rem;font-weight:700;padding:.32rem .75rem;border-radius:999px;
+  box-shadow:var(--shadow);
+}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-head .tag{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt-bg{background:linear-gradient(180deg,#fff, #f6f1ec)}
+
+/* 搜索与筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-field{position:relative;flex:1 1 260px;min-width:200px}
+.search-field input{
+  width:100%;font:inherit;font-size:.94rem;padding:.62rem .9rem .62rem 2.3rem;
+  border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-field input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(194,65,45,.13);background:#fff}
+.search-field .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  font:inherit;font-size:.85rem;cursor:pointer;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .95rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* 漫画卡片网格 */
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .22s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#d9cdc2}
+.card-media{position:relative;overflow:hidden;background:#eee8e2}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.055)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.95);color:var(--brand-dark);
+  font-size:.74rem;font-weight:700;padding:.24rem .62rem;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.12);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{font-size:.79rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem;flex-wrap:wrap}
+.act{
+  font:inherit;font-size:.82rem;cursor:pointer;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .8rem;color:var(--ink-2);transition:all .18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);
+  border:1.5px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state b{display:block;color:var(--ink);font-size:1.05rem;margin-bottom:.3rem}
+
+/* 特色介绍 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.feature .num{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;
+}
+.feature h3{margin-bottom:.4rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 双栏：资讯 + 侧栏 */
+.two-col{display:grid;grid-template-columns:1.55fr .95fr;gap:1.6rem;align-items:start}
+.news-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.15rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#d3c5b8;transform:translateX(3px)}
+.news-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.news-item p{margin:0 0 .55rem;font-size:.9rem;color:var(--ink-2)}
+.news-item time{font-size:.78rem;color:var(--ink-3)}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);margin-bottom:1.25rem;
+}
+.aside-card h3{font-size:1.05rem;margin-bottom:.7rem}
+.aside-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+.aside-card li{margin-bottom:.45rem}
+.author-box{display:flex;gap:.85rem;align-items:flex-start}
+.avatar{
+  width:52px;height:52px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--accent),#4f9c96);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:1.05rem;
+}
+.author-box b{display:block;font-size:1rem}
+.author-box small{color:var(--ink-3)}
+
+/* 作者/投稿 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.step-list{counter-reset:s;list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.step-list li{position:relative;padding-left:2.4rem;font-size:.94rem;color:var(--ink-2)}
+.step-list li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:0;top:.05rem;width:1.65rem;height:1.65rem;border-radius:50%;
+  background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.75rem;max-width:900px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.2rem 1.1rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.3rem;font-weight:400;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* 底部 */
+footer.site{background:#221f1e;color:#cfc8c2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.02em}
+footer.site p,footer.site li{font-size:.88rem;color:#b9b1ab;line-height:1.8}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site a{color:#b9b1ab}
+footer.site a:hover{color:#fff}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#9c948e;
+}
+
+/* 浮层 */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,14px);
+  background:#221f1e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:250;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(24,21,20,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:400;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-bottom:.6rem}
+.modal-panel p{font-size:.93rem;color:var(--ink-2)}
+.modal-panel textarea,.modal-panel input{
+  width:100%;font:inherit;font-size:.93rem;padding:.6rem .8rem;border:1.5px solid var(--line);
+  border-radius:10px;background:var(--bg);color:var(--ink);margin-bottom:.8rem;
+}
+.modal-panel textarea:focus,.modal-panel input:focus{outline:none;border-color:var(--brand);background:#fff}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .split-media{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{position:relative}
+  .nav-links{
+    display:none;position:absolute;right:0;top:calc(100% + .6rem);width:min(260px,84vw);
+    flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.6rem;box-shadow:var(--shadow-lg);gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;font-size:.95rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stats .stat:last-child{grid-column:1/-1}
+  .grid{gap:1rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .toolbar{padding:.75rem;gap:.6rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .footer-bottom{flex-direction:column;gap:.4rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-stats{grid-template-columns:1fr}
+  .hero-stats .stat:last-child{grid-column:auto}
+  .grid{grid-template-columns:1fr}
+  .card-actions .act{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="栗子漫画首页">
+      <span class="logo-mark" aria-hidden="true">栗</span>
+      <span>栗子漫画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="main" aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured">连载精选</a></li>
+        <li><a href="#why">平台特色</a></li>
+        <li><a href="#news">漫画资讯</a></li>
+        <li><a href="#creator">作者投稿</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="btn btn-primary btn-sm" href="#featured">开始阅读</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>每日更新 · 原创国漫首发</span>
+        <h1>栗子漫画：让好故事被认真读完的原创条漫平台</h1>
+        <p class="lead">栗子漫画专注原创条漫与长篇连载，从世界观搭建到分镜节奏，每一步都由编辑部与作者共同打磨。这里既有热血战斗与都市悬疑，也有治愈日常与古风志怪，读者可以按题材、更新频率与收藏热度自由挑选，在安静的版面上把故事一口气读完。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览连载作品</a>
+          <a class="btn btn-ghost" href="#creator">我是作者，想投稿</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>2,600+</b><span>在连载原创作品</span></div>
+          <div class="stat"><b>1,180位</b><span>签约与入驻作者</span></div>
+          <div class="stat"><b>每日 07:30</b><span>固定更新时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <span class="hero-badge">本周主推</span>
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=70" alt="栗子漫画本周主推原创条漫《夜行栗町》的雨夜街景封面插画" loading="eager">
+        <figcaption>《夜行栗町》· 都市悬疑 · 每周三更新 · 章节阅读量突破 420 万</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 连载精选 -->
+  <section id="featured" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Featured Series</span>
+        <h2>连载精选：按题材挑一部想读的栗子漫画</h2>
+        <p>下面的作品均来自栗子漫画编辑部本月推荐池。你可以用关键词搜索作品名与简介，也可以点击题材标签快速筛选；卡片上的点赞与收藏会即时记录你此刻的选择。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-field">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="skip">搜索栗子漫画作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名、作者或题材，如：悬疑" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按题材筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-filter="热血" aria-pressed="false">热血</button>
+          <button class="chip" type="button" data-filter="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" type="button" data-filter="古风" aria-pressed="false">古风</button>
+          <button class="chip" type="button" data-filter="科幻" aria-pressed="false">科幻</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid" aria-live="polite">
+
+        <article class="card" data-tags="悬疑 都市" data-title="夜行栗町 都市 悬疑 林墨" data-likes="1284">
+          <div class="card-media">
+            <span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="栗子漫画《夜行栗町》封面：夜色中的山坡小镇与一盏亮着的窗" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜行栗町</h3>
+            <p>小镇每逢雨季便会多出一个不存在的人影。少年邮差逐户送信，却发现收件人早已在十年前离开。悬疑线缓慢铺开，线索都藏在日常细节里。</p>
+            <div class="meta"><span>作者：林墨</span><span>每周三更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">1284</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="热血 战斗" data-title="逆刃十二 热血 战斗 白川" data-likes="962">
+          <div class="card-media">
+            <span class="badge">热血</span>
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=640&q=70" alt="栗子漫画《逆刃十二》封面：少年持刀背影与燃烧的火光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>逆刃十二</h3>
+            <p>十二把逆刃、十二段旧仇。少年剑客以败者为师，把每一次落败拆成分镜重来。打斗节奏干净利落，适合喜欢强节拍热血的读者。</p>
+            <div class="meta"><span>作者：白川</span><span>每周五更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">962</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 日常" data-title="栗子面包屋 治愈 日常 小满" data-likes="1530">
+          <div class="card-media">
+            <span class="badge">治愈</span>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=640&q=70" alt="栗子漫画《栗子面包屋》封面：清晨烘焙架上刚出炉的面包与暖光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>栗子面包屋</h3>
+            <p>巷口一家只在清晨营业的面包屋，每一位客人都带来一小段生活。没有激烈冲突，却把疲惫城市里那点微小的善意画得很具体。</p>
+            <div class="meta"><span>作者：小满</span><span>每周日更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">1530</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古风 志怪" data-title="听雪录 古风 志怪 苏砚" data-likes="811">
+          <div class="card-media">
+            <span class="badge">古风</span>
+            <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=640&q=70" alt="栗子漫画《听雪录》封面：雪落古桥与撑伞的仕女剪影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>听雪录</h3>
+            <p>落雪的夜里，说书人只听不记，直到某位书生的故事讲到第三年。古风志怪分章节独立成篇，又由一把旧伞串起整条暗线。</p>
+            <div class="meta"><span>作者：苏砚</span><span>每两周更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">811</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 太空" data-title="第九次跃迁 科幻 太空 周亦" data-likes="1077">
+          <div class="card-media">
+            <span class="badge">科幻</span>
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="栗子漫画《第九次跃迁》封面：地球弧线与深空航线的科幻插画" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第九次跃迁</h3>
+            <p>飞船每次都回到母星轨道，船员却记得不同的结局。硬设定之外，更动人的是八个人在密闭空间里逐渐学会互相承认恐惧。</p>
+            <div class="meta"><span>作者：周亦</span><span>每周一更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">1077</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 都市" data-title="回声档案 悬疑 都市 陈拾" data-likes="693">
+          <div class="card-media">
+            <span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=640&q=70" alt="栗子漫画《回声档案》封面：深夜走廊里一盏晃动的走廊灯" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>回声档案</h3>
+            <p>旧录音带里总有第七个人的呼吸声，档案室管理员决定逐盘核对。短章节、强反转，适合通勤路上分片阅读。</p>
+            <div class="meta"><span>作者：陈拾</span><span>每周四更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">693</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState" hidden>
+        <b>暂时没有匹配的栗子漫画作品</b>
+        换一个关键词试试，例如“悬疑”“治愈”，或点击“全部”查看完整列表。
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Why Lizi</span>
+        <h2>栗子漫画的四条底线：更新、清晰、尊重与认真</h2>
+        <p>做漫画平台，技术不难，难的是长期把每一条阅读体验守好。栗子漫画从产品到编辑流程，围绕下面四件事展开，让你的每一次点开都值得。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>稳定更新，不做饥饿营销</h3>
+          <p>每部作品在栗子漫画都有明确的更新周期标注，编辑部按月核对作者进度，并提前一周预告休刊与补更安排。读者不必反复刷新碰运气。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>条漫排版，竖向阅读不费眼</h3>
+          <p>针对手机竖屏重新设计分镜落差与留白，关键对白优先保证字号，夜间模式自动降低蓝光。画面加载采用分段预载，弱网环境也能连贯下滑。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>评论有秩序，讨论有来有往</h3>
+          <p>每话开启独立评论区，管理员在二十四小时内处理不当内容。作者可以挑选优质长评放进“编辑精选”，让读者真正参与到连载讨论中。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>稿酬透明，署名清晰</h3>
+          <p>栗子漫画与作者签署明确的分成协议，稿酬按章节结算并公开说明规则。署名、联合出品与改编授权都在作品页注明，观众与作者互信由此建立。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">News &amp; Notes</span>
+        <h2>漫画资讯：栗子漫画的更新动态与行业观察</h2>
+        <p>这里记录栗子漫画近期的活动、新作上线以及我们对条漫创作的观察笔记，帮助读者与作者了解平台正在发生什么。</p>
+      </div>
+      <div class="two-col">
+        <ul class="news-list">
+          <li class="news-item">
+            <h3>《夜行栗町》第三卷收官，雨夜线索全部回收</h3>
+            <p>作者林墨在卷末后记中说明，小镇失踪案的三个时间点其实都指向同一块旧站牌。第三卷完结话将同步上线人物关系图与手稿分镜，供读者对照阅读。编辑部认为这一卷完成了从悬疑设局到情绪落地的转变，是栗子漫画本年度推荐的悬疑样本。</p>
+            <time datetime="2026-11-28">2026年11月28日</time>
+          </li>
+          <li class="news-item">
+            <h3>栗子漫画冬季新作窗口启动，六部作品进入试读期</h3>
+            <p>试读期持续三周，读者可在作品页留言参与“首话评审”。本轮题材覆盖古风志怪、都市治愈与轻度科幻，其中两部由新人作者独立完成。评审结果将决定作品是否进入正式周更序列，编辑部会公布每部作品的读者反馈摘要。</p>
+            <time datetime="2026-11-19">2026年11月19日</time>
+          </li>
+          <li class="news-item">
+            <h3>关于条漫节奏的三点观察：留白也是分镜的一部分</h3>
+            <p>近两年竖屏阅读占比持续上升，但不少创作者仍沿用横向分镜的密度。栗子漫画创作组整理了三十部高完成度作品的节奏数据，发现每屏保留一到两处呼吸点，读者的平均完读率高出约两成。我们把这套方法写进《作者投稿指南》，免费开放。</p>
+            <time datetime="2026-11-08">2026年11月8日</time>
+          </li>
+          <li class="news-item">
+            <h3>读者投票结果公布：《栗子面包屋》获月度最受欢迎日常作</h3>
+            <p>本月共有四万一千余名读者参与投票，治愈日常类目由《栗子面包屋》以微弱优势领先。作者小满表示下一季将加入季节限定章节，并公开征集读者想看到的面包品类，入选建议会出现在正片背景里。</p>
+            <time datetime="2026-10-30">2026年10月30日</time>
+          </li>
+        </ul>
+        <aside>
+          <div class="aside-card">
+            <h3>编辑部推荐语</h3>
+            <p style="font-size:.9rem;color:var(--ink-2);margin-bottom:0">栗子漫画的推荐逻辑很简单：先把人物立住，再谈设定。我们更愿意推那种读完之后能记住一句台词的作品，而不是只有设定表的故事。</p>
+          </div>
+          <div class="aside-card">
+            <h3>本月更新看板</h3>
+            <ul>
+              <li>周一：《第九次跃迁》第 17 话</li>
+              <li>周三：《夜行栗町》第 24 话</li>
+              <li>周四：《回声档案》第 9 话</li>
+              <li>周五：《逆刃十二》第 31 话</li>
+              <li>周日：《栗子面包屋》第 15 话</li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>编辑联系方式</h3>
+            <div class="author-box">
+              <span class="avatar" aria-hidden="true">栗编</span>
+              <div>
+                <b>栗子漫画编辑部</b>
+                <small>投稿审阅 · 每周一至周五</small>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者投稿 -->
+  <section id="creator">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="tag">For Creators</span>
+          <h2>作者投稿：把草稿变成连载的四个步骤</h2>
+          <p>无论你是已经画完十年的老手，还是第一次尝试竖屏分镜的新人，栗子漫画都欢迎一份认真打磨的样章。我们更看重叙事完成度，而不是画风是否贴近流行。</p>
+        </div>
+        <ol class="step-list">
+          <li><b>准备样章：</b>提交 8 至 16 屏的试读内容，附简短故事梗概与人物小传，帮助编辑快速理解你的叙事意图。</li>
+          <li><b>选题评估：</b>编辑部在十个工作日内完成初审，从可读性、题材辨识度与更新可行性三方面给出具体意见，而不是简单打分。</li>
+          <li><b>试读上线：</b>通过初审的作品进入三周试读期，读者的留言与完读数据会与创作组一起复盘，决定是否进入正式序列。</li>
+          <li><b>签约连载：</b>确认更新周期与稿酬结算方式后正式上线，栗子漫画提供分镜指导、样章校对与必要的推广位支持。</li>
+        </ol>
+        <div style="margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="openSubmit">提交投稿意向</button>
+          <a class="btn btn-ghost" href="#faq">先看投稿常见问题</a>
+        </div>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=70" alt="栗子漫画作者在数位屏前绘制条漫分镜的工作台场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题：关于栗子漫画阅读与投稿</h2>
+        <p>整理读者与作者最常提出的疑问，点击展开查看。若仍有不清楚的地方，可以通过页面底部的联系方式与编辑部沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>在栗子漫画阅读需要付费吗？</summary>
+          <p>栗子漫画的基础章节全部免费开放，付费仅用于少数提前抢先看与高清原图包。是否付费完全由读者自行决定，不影响主线剧情的正常阅读节奏。</p>
+        </details>
+        <details>
+          <summary>新作品多久更新一次？</summary>
+          <p>正式连载作品通常按周更或双周更发布，具体周期在作品页顶部标注。试读期作品按作者进度更新，编辑部会提前公告休更安排，避免读者空等。</p>
+        </details>
+        <details>
+          <summary>投稿是否接受条漫以外的横向漫画？</summary>
+          <p>愿意考虑。栗子漫画以条漫为主，但只要叙事与阅读体验成立，横向分页作品同样可以提交。我们会在评估时说明适配移动端的具体调整建议。</p>
+        </details>
+        <details>
+          <summary>读者可以参与作品的题材方向讨论吗？</summary>
+          <p>可以。每部连载都设有讨论区，作者会在关键节点收集读者意见。但最终创作决定仍属于作者本人，栗子漫画鼓励讨论，不倡导以投票替代创作判断。</p>
+        </details>
+        <details>
+          <summary>作品版权归属如何约定？</summary>
+          <p>作者保留作品的著作权，栗子漫画获得约定范围内的发布与推广授权。改编、周边等衍生开发另行签署协议，不默认包含在基础连载合作中。</p>
+        </details>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="openReport">举报或反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结尾 CTA -->
+  <section>
+    <div class="wrap">
+      <div style="background:linear-gradient(120deg,var(--brand),#d5613c);border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);color:#fff;box-shadow:var(--shadow-lg);text-align:center">
+        <h2 style="color:#fff;margin-bottom:.5rem">今天，就在栗子漫画读完一话好故事</h2>
+        <p style="max-width:52ch;margin:0 auto 1.4rem;color:rgba(255,255,255,.92)">上千部原创连载持续更新，从热血到治愈，从悬疑到古风。收藏你的第一部栗子漫画，明天早晨七点半准时见。</p>
+        <a class="btn" href="#featured" style="background:#fff;color:var(--brand-dark)">回到连载精选</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo"><span class="logo-mark" aria-hidden="true">栗</span><span>栗子漫画</span></span>
+        <p>栗子漫画是专注原创条漫与连载作品的阅读平台，坚持稳定更新、清晰排版与透明合作，让创作者与读者在同一个页面里彼此靠近。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">连载精选</a></li>
+          <li><a href="#why">平台特色</a></li>
+          <li><a href="#news">漫画资讯</a></li>
+          <li><a href="#creator">作者投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">阅读常见问题</a></li>
+          <li><a href="#featured">题材分类浏览</a></li>
+          <li><a href="#news">更新看板</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>投稿邮箱：creator@lizimanga.example</li>
+          <li>合作咨询：bd@lizimanga.example</li>
+          <li>读者反馈：support@lizimanga.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 栗子漫画 · 原创国漫平台 · 保留所有权利</span>
+      <span>页面内容持续更新，欢迎读者与作者共同参与</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <h3 id="submitTitle">投稿意向登记</h3>
+    <p>留下基本信息，栗子漫画编辑部会在十个工作日内与你联系。当前为演示表单，不会真实发送数据。</p>
+    <label class="skip" for="subName">作者笔名</label>
+    <input id="subName" type="text" placeholder="作者笔名">
+    <label class="skip" for="subMail">联系邮箱</label>
+    <input id="subMail" type="email" placeholder="联系邮箱">
+    <label class="skip" for="subMsg">作品梗概</label>
+    <textarea id="subMsg" rows="3" placeholder="用两三句话说明作品题材与梗概"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-close>取消</button>
+      <button class="btn btn-primary btn-sm" type="button" id="submitSend">提交意向</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">反馈与举报</h3>
+    <p>如果你发现内容排版错误、图片加载异常或评论不当，请在这里简要说明，我们会尽快核实处理。</p>
+    <label class="skip" for="reportType">问题类型</label>
+    <input id="reportType" type="text" placeholder="问题类型，例如：图片无法加载">
+    <label class="skip" for="reportMsg">具体情况</label>
+    <textarea id="reportMsg" rows="3" placeholder="请描述具体页面位置与情况"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-close>关闭</button>
+      <button class="btn btn-primary btn-sm" type="button" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 活跃导航高亮 */
+  var sections = document.querySelectorAll('section[id]');
+  var navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+  function setActive(){
+    var pos = window.scrollY + 120, cur = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s.id; });
+    navAnchors.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href') === '#' + cur ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 搜索与标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (tags + ' ' + title + ' ' + card.textContent).toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      toast(liked ? '已为这部栗子漫画点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的栗子漫画收藏夹' : '已从收藏夹移除');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制到剪贴板'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){ document.getElementById(id).classList.add('open'); }
+  function closeModals(){
+    document.querySelectorAll('.modal.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m || e.target.hasAttribute('data-close')) closeModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var mail = document.getElementById('subMail').value.trim();
+    if(!name || !mail){ toast('请填写笔名与联系邮箱'); return; }
+    closeModals();
+    toast('投稿意向已记录，编辑部将尽快联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subMail').value = '';
+    document.getElementById('subMsg').value = '';
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    if(!document.getElementById('reportMsg').value.trim()){ toast('请简要描述具体情况'); return; }
+    closeModals();
+    toast('反馈已收到，感谢你帮助我们改进');
+    document.getElementById('reportType').value = '';
+    document.getElementById('reportMsg').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
